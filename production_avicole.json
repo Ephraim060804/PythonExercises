@@ -1,0 +1,57 @@
+{
+    "entreprise": "Aviprod Plus",
+    "date": "2026-02-26",
+    "ressources_disponibles": {
+       "Quantite":{
+            "oeufs": 500,
+            "fruits": 300,
+            "sucre": 200,
+            "emballages": 400
+       },
+       "Prix unitaire":{
+            "oeufs": 125,
+            "fruits": 500,
+            "sucre": 650,
+            "emballages": 325
+        
+
+       }
+        
+    },
+    "produits": {
+        "BEO": {
+            "oeufs": 8,
+            "fruits": 2,
+            "sucre": 1,
+            "emballages": 10,
+            "temps": 30,
+            "profit": 6000
+        },
+        "SPA": {
+            "oeufs": 5,
+            "fruits": 5,
+            "sucre": 3,
+            "emballages": 10,
+            "temps": 45,
+            "profit": 3500
+        },
+        "LPV": {
+            "oeufs": 10,
+            "fruits": 1,
+            "sucre": 2,
+            "emballages": 10,
+            "temps": 25,
+            "profit": 2000
+        }
+    },
+    "contraintes": {
+        "demande_min": {
+            "BEO": 20,
+            "SPA": 15,
+            "LPV": 10
+        },
+        
+        "max_total_lots": 100,
+        "ratio_max_BEO_SPA": 2
+    }
+}
